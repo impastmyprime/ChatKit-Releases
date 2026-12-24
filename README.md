@@ -20,18 +20,18 @@ The installer is unsigned, so Windows may show a SmartScreen warning. ChatKit ve
 
 | Game | Mod | Open chat | Other controls |
 | --- | --- | --- | --- |
-| PEAK | Peak Chatter | **/** | Scroll through earlier messages while chat is open. |
+| PEAK | PeakTextChat + Peak Chatter | **/** | Scroll through earlier messages while chat is open. |
 | Cat Mail Co. | CatChat | **T** | Hold **V**, point to a reaction and release. Right-click to cancel. |
 
 Press **Enter** to send or **Esc** to cancel.
 
-**PEAK** — Everyone who wants to exchange messages needs Peak Chatter 2.0. It replaces PeakTextChat and uses a separate chat channel. Your messages and your teammates’ messages play in different voices. The sounds play locally, without sending audio over the network.
+**PEAK** — [PeakTextChat](https://thunderstore.io/c/peak/p/borealityy/PeakTextChat/) by borealityy provides the chat box, controls and multiplayer messages. Peak Chatter adds two voices on your PC. Players with a compatible version of PeakTextChat can chat with you even without the voice add-on.
 
 **Cat Mail Co.** — Install the same CatChat version on the host and guest PCs. Reactions appear in chat and briefly above the sender’s cat. Open chat and use the mouse wheel to read older messages.
 
 ## Updates and removal
 
-ChatKit updates installations it recognizes. When upgrading PEAK, it backs up the original chat plugin before replacing it. Open **Settings → Backups** to find the saved files. If ChatKit reports an unfamiliar plugin, check which mod manager installed it before making changes.
+ChatKit updates installations it recognizes. It backs up recognized plugins before replacing them. Open **Settings → Backups** to find the saved files. If ChatKit reports an unfamiliar plugin, check which mod manager installed it before making changes.
 
 To remove a game’s mods, close the game and choose **Settings → Uninstall mods** in ChatKit. Modified files are preserved. Uninstalling ChatKit through Windows only removes the launcher.
 
